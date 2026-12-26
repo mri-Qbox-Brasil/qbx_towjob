@@ -6,12 +6,13 @@
         "not_towing_vehicle": "Sie müssen in Ihrem Abschleppfahrzeug sitzen",
         "too_far_away": "Du bist zu weit weg",
         "no_work_done": "Sie haben noch keine Arbeit erledigt",
+        "already_rented": "Gib zuerst dein gemietetes Fahrzeug zurück",
         "no_deposit": "$%s Kaution erforderlich"
     },
     "success": {
         "paid_with_cash": "$%s Kaution mit Bargeld bezahlt",
         "paid_with_bank": "$%s Kaution von der Bank bezahlt",
-        "refund_to_cash": "$%s Kaution mit Bargeld bezahlt",
+        "refund_to_cash": "$%s Kaution zurückerstattet",
         "you_earned": "Sie haben $%s verdient"
     },
     "menu": {

@@ -6,12 +6,13 @@
         "not_towing_vehicle": "Трябва да бъдеш в репатрак!",
         "too_far_away": "Твърде далеч си!",
         "no_work_done": "Нямаш възложена работа все още!",
+        "already_rented": "Първо върни наетото превозно средство",
         "no_deposit": "$%s изисква се депозит"
     },
     "success": {
         "paid_with_cash": "$%s Платен депозит (кеш)",
         "paid_with_bank": "$%s Платен депозит (банка)",
-        "refund_to_cash": "$%s Платен депозит (кеш)",
+        "refund_to_cash": "$%s Върнат депозит",
         "you_earned": "Получи $%s"
     },
     "menu": {
@@ -30,11 +31,11 @@
     "info": {
         "tow": "Качете автомобила на платформата",
         "toggle_npc": "Започни работа",
-        "skick": "Attempted exploit abuse"
+        "skick": "Опит за злоупотреба с експлойт"
     },
     "label": {
-        "payslip": "Payslip",
-        "vehicle": "Vehicle",
+        "payslip": "Фиш за заплата",
+        "vehicle": "Автомобил",
         "npcz": "NPCZone"
     }
 }

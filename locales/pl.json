@@ -6,12 +6,13 @@
         "not_towing_vehicle": "Musisz być w auto lawecie",
         "too_far_away": "Jesteś zbyt daleko",
         "no_work_done": "Nie wykonałeś jeszcze żadnej pracy",
+        "already_rented": "Najpierw zwróć wynajęty pojazd",
         "no_deposit": "Wymagany depozyt %s$"
     },
     "success": {
         "paid_with_cash": "Depozyt %s$ zapłacony gotówką",
         "paid_with_bank": "Depozyt %s$ zapłacony z banku",
-        "refund_to_cash": "Depozyt %s$ zwrócony gotówką",
+        "refund_to_cash": "Depozyt %s$ zwrócony",
         "you_earned": "Zarobiłeś %s$"
     },
     "menu": {
