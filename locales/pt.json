@@ -6,12 +6,13 @@
         "not_towing_vehicle": "Deves estar no teu veículo de reboque",
         "too_far_away": "Estás demasiado longe",
         "no_work_done": "Ainda não fizeste nenhum trabalho",
+        "already_rented": "Devolve primeiro o veículo alugado",
         "no_deposit": "É necessário um depósito de %s€"
     },
     "success": {
         "paid_with_cash": "Depósito de %s€ pago em dinheiro",
         "paid_with_bank": "Depósito de %s€ pago a partir do banco",
-        "refund_to_cash": "Depósito de %s€ pago em dinheiro",
+        "refund_to_cash": "Depósito de %s€ devolvido",
         "you_earned": "Ganhaste %s€"
     },
     "menu": {

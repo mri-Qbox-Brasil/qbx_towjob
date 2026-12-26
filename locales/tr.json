@@ -6,12 +6,13 @@
     "not_towing_vehicle": "Bu işlemi yapabilmek için çekici aracın içinde olmalısın",
     "too_far_away": "Çok uzaktasın",
     "no_work_done": "Henüz hiçbir iş yapmadın",
+    "already_rented": "Önce kiraladığın aracı iade et",
     "no_deposit": "$%s Depozito gerekli"
   },
   "success": {
     "paid_with_cash": "$%s Depozito nakit ödendi",
     "paid_with_bank": "$%s Depozito bankadan ödendi",
-    "refund_to_cash": "$%s Depozito nakit olarak iade edildi",
+    "refund_to_cash": "$%s Depozito iade edildi",
     "you_earned": "$%s kazandın"
   },
   "menu": {

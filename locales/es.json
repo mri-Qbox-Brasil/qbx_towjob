@@ -6,12 +6,13 @@
         "not_towing_vehicle": "Debes estar en una grúa primero",
         "too_far_away": "Estás demasiado lejos",
         "no_work_done": "Aún no has hecho ningún encargo.",
+        "already_rented": "Primero devuelve el vehículo que has alquilado",
         "no_deposit": "Se necesita un depósito de %s$"
     },
     "success": {
         "paid_with_cash": "Depósito de %s$ pagado en efectivo",
         "paid_with_bank": "Depósito de %s$ pagado por transferencia bancaria",
-        "refund_to_cash": "Depósito de %s$ devuelto en efectivo",
+        "refund_to_cash": "Depósito de %s$ devuelto",
         "you_earned": "Has cobrado %s$"
     },
     "menu": {
@@ -30,11 +31,11 @@
     "info": {
         "tow": "Coloca el vehículo en la parte de atrás de tu grúa de plataforma",
         "toggle_npc": "Alternar trabajos de NPC",
-        "skick": "Attempted exploit abuse"
+        "skick": "Intento de abuso de exploits"
     },
     "label": {
-        "payslip": "Payslip",
-        "vehicle": "Vehicle",
+        "payslip": "Pago",
+        "vehicle": "Vehículo",
         "npcz": "NPCZone"
     }
 }

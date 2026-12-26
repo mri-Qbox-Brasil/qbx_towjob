@@ -6,12 +6,13 @@
         "not_towing_vehicle": "Musíte být ve svém odtahovém vozidle",
         "too_far_away": "Jste příliš daleko",
         "no_work_done": "Zatím jste neudělali žádnou práci",
+        "already_rented": "Nejprve vraťte pronajaté vozidlo",
         "no_deposit": "Vyžadována záloha ve výši $%s"
     },
     "success": {
         "paid_with_cash": "Záloha ve výši $%s zaplacena hotově",
         "paid_with_bank": "Záloha ve výši $%s zaplacena z banky",
-        "refund_to_cash": "$%s Záloha vrácena hotově",
+        "refund_to_cash": "Záloha ve výši $%s vrácena",
         "you_earned": "Vydělali jste si $%s"
     },
     "menu": {
